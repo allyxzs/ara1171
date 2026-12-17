@@ -1,0 +1,13 @@
+{
+  "name": "Community library",
+  "step_free": true,
+  "ramp_slope_pct": 6,
+  "door_width_cm": 86,
+  "accessible_toilet": true,
+  "tactile_paving": false,
+  "handrails": true,
+  "elevator_or_ground": true,
+  "reserved_parking": true,
+  "counter_height_cm": 78,
+  "clear_signage": true
+}
